@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITE193 Final Login</title>
+
+<link rel="stylesheet" href="ITE193MP2-Mipanga.css">
+</head>
+<body>
+
+
+<div id="login-container" class="login-container">
+<h2>ITE193 Login</h2>
+<input id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<button id="check-btn">Check</button>
+<button id="login-btn">Login</button>
+<button id="signup-btn">Sign Up</button>
+<button onclick="window.close()">Exit</button>
+<div id="message"></div>
+</div>
+
+
+<div id="dashboard">
+<div class="top-bar">
+    <div>Dashboard</div>
+    <div>
+        <span id="profile-name"></span>
+        <div class="settings-wrapper">
+            <button id="settings-btn">Settings ▼</button>
+            <div class="dropdown" id="settings-menu">
+                <button id="change-pass-btn">Change Password</button>
+            </div>
+        </div>
+        <button class="logout-btn" id="logout-btn">Logout</button>
+    </div>
+</div>
+
+<h1>Welcome to Mipanga ITE193 Dashboard!</h1>
+</div>
+
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<h3>Change Password</h3>
+<input type="password" id="old-pass" placeholder="Old Password">
+<input type="password" id="new-pass" placeholder="New Password">
+<input type="password" id="confirm-pass" placeholder="Confirm Password">
+<div id="pass-msg"></div>
+<button id="save-pass-btn">Save</button>
+<button id="cancel-pass-btn">Cancel</button>
+</div>
+</div>
+
+<script src="ITE193MP2-Mipanga.js"></script>
+</body>
+</html>
